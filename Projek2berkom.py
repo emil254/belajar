@@ -1,4 +1,14 @@
+#Program Smart Food Locker di Asrama ITB Jatinangor
+#Menjamin keamanan makanan tiap penghuni asrama dengan membuat suatu kode khusus
 import random
+
+#KAMUS PROGRAM UTAMA
+# i,j,k,m, N, jam_antar, menit_antar = int
+# hari, kategori_makanan, locker_hangat, locker_dingin = list of str
+# hari_jemput, jam_jemput, menit_jemput, kesempatank, kesempatanc, locker, kode_output, kode_customer = array [' '] of N
+# hari_ini, pilih_kategori, kode, identitas = str
+# kurir = bool
+
 i= 0
 j = 0
 k = 0
@@ -9,6 +19,9 @@ locker_hangat = ["01","02","03","04","05"]
 locker_dingin = ["06","07","08","09","10"]
 
 def buat_kode_kurir(N):
+    #KAMUS SUBPROGRAM 1
+    # kode_output = array [' '] of N
+    # Kode_pesanan = int
     kode_output = [" " for m in range(0,N)]
     for m in range(0, N):
         Kode_pesanan = random.randint(10000, 100000)
@@ -17,6 +30,9 @@ def buat_kode_kurir(N):
     return kode_output
 
 def buat_kode_customer(N, kode_output):
+    #KAMUS SUBPROGRAM 1
+    # kode_output = array [' '] of N
+    # kode_customer = array [' '] of N
     kode_customer = [" " for m in range(0,N)]
     print("Sisi Customer")
     for m in range(0, N):
@@ -136,6 +152,7 @@ while True:
     else:
         print("Sebentar ya, kurir belum tiba")
         identitas = str(input("Apakah anda customer atau kurir: "))
+
 
 
 
